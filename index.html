@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rajarshi Chakraborty | Portfolio</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar">
+      <div class="logo">Rajarshi<span>.</span></div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="menu-icon" onclick="toggleMenu()">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <p class="intro">Hello, I'm</p>
+      <h1>Rajarshi Chakraborty</h1>
+      <h2><span id="typing"></span></h2>
+
+      <p class="hero-desc">
+        M.Tech Computer Science & Engineering student at VIT Vellore.
+        I build full-stack applications, REST APIs, AI/ML systems, and scalable software solutions.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn primary-btn">View Projects</a>
+        <a href="#contact" class="btn outline-btn">Hire Me</a>
+      </div>
+
+      <div class="social-icons">
+        <a href="https://github.com/Rajarshi660" target="_blank">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/rajarshi-chakraborty" target="_blank">
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+        <a href="mailto:rajarshichakraborty97@gmail.com">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <div class="image-bg"></div>
+      <img src="photo.jpg" alt="Rajarshi Chakraborty" />
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-container">
+      <div class="about-card">
+        <i class="fa-solid fa-code"></i>
+        <h3>Software Developer</h3>
+        <p>
+          Experienced in backend development, REST APIs, databases,
+          frontend interfaces, and full software development lifecycle.
+        </p>
+      </div>
+
+      <div class="about-card">
+        <i class="fa-solid fa-brain"></i>
+        <h3>AI/ML Enthusiast</h3>
+        <p>
+          Interested in Machine Learning, NLP, GenAI, RAG pipelines,
+          LangChain, LangGraph, and Federated Learning.
+        </p>
+      </div>
+
+      <div class="about-card">
+        <i class="fa-solid fa-rocket"></i>
+        <h3>Fast Learner</h3>
+        <p>
+          Self-directed, proactive, good communicator, and passionate
+          about building impactful technology products.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="section dark-section">
+    <h2 class="section-title">Education</h2>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>M.Tech in Computer Science & Engineering</h3>
+        <p>VIT Vellore</p>
+        <span>2025 - 2027 | CGPA: 8.10</span>
+      </div>
+
+      <div class="timeline-item">
+        <h3>B.Tech in Information Technology</h3>
+        <p>Govt. College of Engineering & Textile Technology</p>
+        <span>2021 - 2025 | CGPA: 8.06</span>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Class XII</h3>
+        <p>Central Modern School, Kolkata</p>
+        <span>2021 | 83.1%</span>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Class X</h3>
+        <p>Central Modern School, Kolkata</p>
+        <span>2019 | 75.8%</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills-grid">
+      <div class="skill-box">
+        <h3>Languages</h3>
+        <div class="badges">
+          <span>Java</span>
+          <span>C</span>
+          <span>Python</span>
+          <span>JavaScript</span>
+        </div>
+      </div>
+
+      <div class="skill-box">
+        <h3>Frontend</h3>
+        <div class="badges">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>React.js</span>
+          <span>UI/UX</span>
+        </div>
+      </div>
+
+      <div class="skill-box">
+        <h3>Backend</h3>
+        <div class="badges">
+          <span>Node.js</span>
+          <span>Express.js</span>
+          <span>FastAPI</span>
+          <span>Flask</span>
+          <span>REST APIs</span>
+          <span>JWT</span>
+        </div>
+      </div>
+
+      <div class="skill-box">
+        <h3>Databases</h3>
+        <div class="badges">
+          <span>MongoDB</span>
+          <span>MySQL</span>
+        </div>
+      </div>
+
+      <div class="skill-box">
+        <h3>DevOps</h3>
+        <div class="badges">
+          <span>Docker</span>
+          <span>Kubernetes</span>
+          <span>GitHub Actions</span>
+          <span>Jenkins</span>
+          <span>AWS</span>
+          <span>Linux</span>
+        </div>
+      </div>
+
+      <div class="skill-box">
+        <h3>AI / ML</h3>
+        <div class="badges">
+          <span>PyTorch</span>
+          <span>Scikit-learn</span>
+          <span>NLP</span>
+          <span>GenAI</span>
+          <span>LangChain</span>
+          <span>RAG</span>
+          <span>Federated Learning</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section dark-section">
+    <h2 class="section-title">Featured Projects</h2>
+
+    <div class="project-grid">
+      <div class="project-card">
+        <div class="project-icon">
+          <i class="fa-solid fa-robot"></i>
+        </div>
+        <h3>Confused Box</h3>
+        <h4>Federated Learning Chatbot</h4>
+        <p>
+          Developed a federated learning chatbot using PyTorch that trains across
+          decentralized nodes without sharing raw data, achieving 87% accuracy.
+        </p>
+        <div class="project-tags">
+          <span>PyTorch</span>
+          <span>NLP</span>
+          <span>Docker</span>
+          <span>MLflow</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon">
+          <i class="fa-solid fa-map-location-dot"></i>
+        </div>
+        <h3>Wanderlust</h3>
+        <h4>Global Property Listing Platform</h4>
+        <p>
+          Built a full-stack marketplace with REST APIs, JWT authentication,
+          MongoDB schema design, React frontend, TypeScript, and Mapbox SDK.
+        </p>
+        <div class="project-tags">
+          <span>React</span>
+          <span>Node.js</span>
+          <span>MongoDB</span>
+          <span>Mapbox</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon">
+          <i class="fa-solid fa-users"></i>
+        </div>
+        <h3>Ehsaas</h3>
+        <h4>Social Networking Platform</h4>
+        <p>
+          Created a social networking and matchmaking platform with real-time chat,
+          JWT authentication, Cloudinary integration, and matching engine.
+        </p>
+        <div class="project-tags">
+          <span>Node.js</span>
+          <span>MongoDB</span>
+          <span>JWT</span>
+          <span>Cloudinary</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="section">
+    <h2 class="section-title">Work Experience</h2>
+
+    <div class="experience-card">
+      <div class="experience-left">
+        <i class="fa-solid fa-briefcase"></i>
+      </div>
+
+      <div class="experience-right">
+        <h3>Software Developer Intern</h3>
+        <h4>Oasis Infobyte | Feb 2023 - Jul 2023</h4>
+
+        <p>
+          Engineered Java-based backend services with clean REST APIs,
+          designed relational database schemas, wrote optimized SQL queries,
+          and created shell-scripted Linux integrations.
+        </p>
+
+        <p>
+          Worked on unit testing, code reviews, GitHub Actions CI/CD pipelines,
+          and Git branching workflows to catch regressions before staging.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="achievements" class="section dark-section">
+    <h2 class="section-title">Achievements</h2>
+
+    <div class="achievement-grid">
+      <div class="achievement-card">
+        <h3>170+</h3>
+        <p>DSA Problems Solved on LeetCode</p>
+      </div>
+
+      <div class="achievement-card">
+        <h3>483</h3>
+        <p>VITMEE Rank</p>
+      </div>
+
+      <div class="achievement-card">
+        <h3>4833</h3>
+        <p>WBJEE Rank</p>
+      </div>
+
+      <div class="achievement-card">
+        <h3>2+</h3>
+        <p>Hackathon Participations</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact-section">
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="contact-box">
+      <p>
+        <i class="fa-solid fa-envelope"></i>
+        <a href="mailto:rajarshichakraborty97@gmail.com">
+          rajarshichakraborty97@gmail.com
+        </a>
+      </p>
+
+      <p>
+        <i class="fa-solid fa-phone"></i>
+        <a href="tel:+917605846695">+91 7605846695</a>
+      </p>
+
+      <p>
+        <i class="fa-brands fa-github"></i>
+        <a href="https://github.com/Rajarshi660" target="_blank">
+          github.com/Rajarshi660
+        </a>
+      </p>
+
+      <p>
+        <i class="fa-brands fa-linkedin"></i>
+        <a href="https://www.linkedin.com/in/rajarshi-chakraborty" target="_blank">
+          linkedin.com/in/rajarshi-chakraborty
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Rajarshi Chakraborty | Designed with HTML, CSS & JavaScript</p>
+  </footer>
+
+  <button id="topBtn" onclick="scrollToTop()">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
